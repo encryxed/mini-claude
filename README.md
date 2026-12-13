@@ -47,3 +47,9 @@ It runs a small server on `127.0.0.1:47823` and adds Claude Code [http hooks](ht
 Your other hooks and settings stay as they are. The first time it changes anything it saves a backup at `settings.json.miniclaude-original`. If the pet isn't running Claude just works like normal.
 
 Settings and a log live in a `data` folder next to the exe.
+
+## License
+
+Mini Claude is source-available under the PolyForm Noncommercial License 1.0.0.
+You can use it, read the code, and change it for personal or other noncommercial
+use. You can't sell it or use it commercially. See LICENSE.
